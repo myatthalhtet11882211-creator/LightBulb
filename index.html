@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+</head>
+<body>
+    <h1>Light Bulb Project</h1>
+    <p id="status"></p>
+    <img id="bulbs" src="image/off.PNG" alt=""> <br><br>
+    <button onclick="switchOn ()">switch On</button>
+    <button onclick="switchOff ()">switch Off</button>
+
+    <br><br>
+    <p>Design by MTH</p>
+
+</body>
+<script>
+    function switchOn() {
+        document.getElementById ('status').innerHTML= "မီးလင်းတာ";
+        document.getElementById ('bulbs').src ="image/on.PNG" ;
+    }
+
+    function switchOff() {
+        document.getElementById ('status').innerHTML= "မီးပိတ်တာ";
+         document.getElementById ('bulbs').src="image/off.PNG" ;
+    }
+</script>
+</html>
